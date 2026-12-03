@@ -111,11 +111,7 @@ Engineering leader with **12+ years in software engineering** and **8+ years lea
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Andruschakevich&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=a855f7&text_color=cbd5e1" alt="Yurii's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Andruschakevich&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=22d3ee&line=6366f1&point=a855f7&area=true" alt="Yurii's Activity Graph" />
+  <img src="https://streak-stats.demolab.com/?user=Andruschakevich&theme=tokyonight&hide_border=true&background=0d1117&ring=22d3ee&fire=a855f7&currStreakLabel=22d3ee&sideLabels=cbd5e1&dates=94a3b8&currStreakNum=f8fafc&sideNums=f8fafc" alt="Yurii's GitHub Streak & Contributions" />
 </p>
 
 ---
