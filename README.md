@@ -7,7 +7,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Location-Remote%20(Any%20Time%20Zone)-0f172a?style=for-the-badge&logo=globe&logoColor=22d3ee&labelColor=070b14" alt="Remote" />
   <img src="https://img.shields.io/badge/AWS-Certified%20Solutions%20Architect-0f172a?style=for-the-badge&logo=amazonaws&logoColor=ff9900&labelColor=070b14" alt="AWS Certified Solutions Architect" />
-  <img src="https://komarev.com/ghpvc/?username=Andruschakevich&style=for-the-badge&color=6366f1&labelColor=070b14" alt="Profile Views" />
 </p>
 
 <p align="center">
@@ -18,6 +17,10 @@
     <img src="https://img.shields.io/badge/Portfolio-workers.dev-7c3aed?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Portfolio" />
   </a>
 </p>
+
+<!-- u8views:start -->
+[![Andruschakevich profile views](https://u8views.com/api/v1/github/profiles/8364774/views/day-week-month-total-count.svg)](https://u8views.com/github/Andruschakevich)
+<!-- u8views:end -->
 
 ---
 
