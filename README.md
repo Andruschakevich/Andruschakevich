@@ -114,6 +114,14 @@ Engineering leader with **12+ years in software engineering** and **8+ years lea
   <img src="https://streak-stats.demolab.com/?user=Andruschakevich&theme=tokyonight&hide_border=true&background=0d1117&ring=22d3ee&fire=a855f7&currStreakLabel=22d3ee&sideLabels=cbd5e1&dates=94a3b8&currStreakNum=f8fafc&sideNums=f8fafc" alt="Yurii's GitHub Streak & Contributions" />
 </p>
 
+<!-- u8views:start -->
+<p align="center">
+  <a href="https://u8views.com/github/Andruschakevich">
+    <img src="https://u8views.com/api/v1/github/profiles/8364774/views/day-week-month-total-count.svg" alt="Andruschakevich profile views" />
+  </a>
+</p>
+<!-- u8views:end -->
+
 ---
 
 <p align="center">
